@@ -6,7 +6,7 @@ cd ~/Sites/
 
 ## 02.
 Create a new project in this directory:
-```
+```console
 lsv-interactive your_project_name
 ```
 
@@ -19,6 +19,6 @@ npm install
 
 ## 04.
 Start the live reloading and bundling server:
-```
+```console
 npm run watch
 ```
