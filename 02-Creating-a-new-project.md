@@ -20,5 +20,5 @@ npm install
 ## 04.
 Start the live reloading and bundling server:
 ```console
-npm run watch
+npm start
 ```
