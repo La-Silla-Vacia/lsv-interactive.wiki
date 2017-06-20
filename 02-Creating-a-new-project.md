@@ -7,18 +7,11 @@ cd ~/Sites/
 ## 02.
 Create a new project in this directory:
 ```console
-lsv-interactive your_project_name
+lsv-interactive 
 ```
 
 ## 03.
-Go inside the directory and install the npm packages:
-```console
-cd your_project_name
-npm install
-```
+Follow the steps.
 
 ## 04.
-Start the live reloading and bundling server:
-```console
-npm start
-```
+Open the new directory in your favorite IDE (code-editor) and create something cool.
