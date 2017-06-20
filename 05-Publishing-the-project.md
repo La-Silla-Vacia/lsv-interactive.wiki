@@ -1,5 +1,5 @@
 When you're convinced you want to upload you're code to the server simply type this in the terminal:
-```terminal
+```console
 yarn run deploy
 ```
 
