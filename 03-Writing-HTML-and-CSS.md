@@ -1,17 +1,11 @@
 ## 01.
-Open your project with your favorite editor, for example Atom
+Open your project with your favorite editor, for example InteliJ or Atom
 
 ## 02.
-Inside the `src` directory you find `base.js` and `styles.css`. These are the entry files
+Inside the `src` directory you find `base.js` and `base.css`. These are the entry files.
 
 ## 03.
-We use Preact, a lightweight React alternative and CSS Modules.
+We use Preact, a lightweight React alternative and CSS Modules. So if you want to give an element a class, you have to use `className={s.myClassName}` instead of `class="myClassName"`. All classes will be hashed automatically to prevent duplicates and/or unwanted conflicts with the parent site.
 
 ## 04.
-At the location where you see `Hello world` you write any HTML you like.
-
-## 05.
-To assign classes from the CSS to the HTML you have to write
-```jsx
-<div className={s.yourClassName}></div>
-```
+Inside the `render()` function you can write all the HTML you like.
