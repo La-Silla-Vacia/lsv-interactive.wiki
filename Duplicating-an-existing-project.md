@@ -28,6 +28,9 @@ In older projects build on older versions of `lsv-interactive` you may find the 
 ### Save the changes and commit.
 Now hit `cmd + k` on your keyboard to commit your changes to the new repository.
 
+### Error on deploy?
+If you get an error after running `yarn deploy`check if the `dist`directory exists. If not create it in the root directory.
+
 ### Change style and JavaScript dialects
 If you have not done this already, open the preferences of InteliJ (`cmd + ,`) and go to `Languages and Frameworks -> Stylesheets`. Change the project CSS dialect to `PostCSS`. If you haven't changed the JavaScript dialect yet, you can also change it here. Go to `Languages and Frameworks -> Javascript` and change the language version to `React JSX`.
 
